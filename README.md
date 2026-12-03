@@ -11,6 +11,7 @@ plugin sits in its own subdirectory under [`plugins/`](plugins/).
 | Plugin | Description |
 | :----- | :---------- |
 | [`can`](plugins/can) | Slash commands for the Can kanban workflow (`/can:pr`, `/can:deliver`), bundling the hosted Can MCP server. |
+| [`inv`](plugins/inv) | The hosted Investment Analyzer MCP server: your household's accounts, trades, balances and retirement plan, with its `plan-review` and `checkup` prompts. |
 
 ## Install
 
@@ -19,12 +20,13 @@ Add this marketplace, then install the plugins you want:
 ```
 /plugin marketplace add randomfactlabs/agent-plugins
 /plugin install can@randomfactlabs
+/plugin install inv@randomfactlabs
 ```
 
-The `can` plugin registers and auto-starts the hosted Can MCP server. That
-server uses OAuth 2.1, so the first time you use it, run `/mcp` and complete the
-one-time Can sign-in in the browser; tokens refresh automatically thereafter.
-Installing the plugin does **not** authenticate you — that interactive step is
+Each plugin registers and auto-starts its product's hosted MCP server. Those
+servers use OAuth, so the first time you use one, run `/mcp` and complete the
+one-time sign-in in the browser; tokens refresh automatically thereafter.
+Installing a plugin does **not** authenticate you — that interactive step is
 per-user and unavoidable.
 
 ## Develop locally
@@ -49,15 +51,19 @@ agent-plugins/
 ├── .claude-plugin/
 │   └── marketplace.json        # marketplace catalog (lists every plugin)
 └── plugins/
-    └── can/
+    ├── can/
+    │   ├── .claude-plugin/
+    │   │   └── plugin.json     # plugin manifest
+    │   ├── .mcp.json           # bundled Can MCP server registration
+    │   └── skills/
+    │       ├── pr/
+    │       │   └── SKILL.md    # /can:pr
+    │       └── deliver/
+    │           └── SKILL.md    # /can:deliver
+    └── inv/
         ├── .claude-plugin/
         │   └── plugin.json     # plugin manifest
-        ├── .mcp.json           # bundled Can MCP server registration
-        └── skills/
-            ├── pr/
-            │   └── SKILL.md     # /can:pr
-            └── deliver/
-                └── SKILL.md     # /can:deliver
+        └── .mcp.json           # bundled Investment Analyzer MCP server registration
 ```
 
 Manifests live in `.claude-plugin/`; everything else (`skills/`, `.mcp.json`)
