@@ -31,10 +31,12 @@ defaults to `To Do` and is matched case-insensitively by name.
 
 ## 1. Inventory before you touch anything
 
-1. `list_tickets` with `columnName` for the target column, then `get_ticket`
-   each key once: the reply carries the body that step 3 briefs verbatim *and*
-   the ticket's `links`, which lists never carry. Then `list_columns` once for
-   the `in-progress` and `done` column ids.
+1. One `list_tickets` with `columnName` and `view: "full"` for the target
+   column: each item carries the body that step 3 briefs verbatim *and* the
+   ticket's `links`, so no `get_ticket` per key. If the reply is truncated or
+   has a `nextCursor`, repeat with a smaller `pageSize` and follow
+   `nextCursor` until it is null. Then `list_columns` once for the
+   `in-progress` and `done` column ids.
 2. **Check each ticket's linked PRs.** A `github` / `pull_request` link is a PR
    already made for the ticket, and its `state` stays in sync when the
    workspace has GitHub connected:
