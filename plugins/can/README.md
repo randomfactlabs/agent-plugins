@@ -28,7 +28,7 @@ sign-in; tokens refresh automatically afterward.
 ## Install
 
 ```
-/plugin marketplace add randomfactlabs/claude-plugins
+/plugin marketplace add randomfactlabs/agent-plugins
 /plugin install can@randomfactlabs
 ```
 

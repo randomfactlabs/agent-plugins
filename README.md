@@ -1,6 +1,6 @@
-# claude-plugins
+# agent-plugins
 
-Claude Code plugins for the RandomFact product suite.
+Claude Code plugins for the Random Fact product suite.
 
 This repository is a Claude Code **plugin marketplace**: the catalog lives at
 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) and each
@@ -17,7 +17,7 @@ plugin sits in its own subdirectory under [`plugins/`](plugins/).
 Add this marketplace, then install the plugins you want:
 
 ```
-/plugin marketplace add randomfactlabs/claude-plugins
+/plugin marketplace add randomfactlabs/agent-plugins
 /plugin install can@randomfactlabs
 ```
 
@@ -45,7 +45,7 @@ claude plugin validate ./plugins/can
 ## Layout
 
 ```
-claude-plugins/
+agent-plugins/
 ├── .claude-plugin/
 │   └── marketplace.json        # marketplace catalog (lists every plugin)
 └── plugins/
