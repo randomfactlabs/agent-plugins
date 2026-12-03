@@ -20,8 +20,8 @@ same Google account you use for the app. Tokens refresh automatically after
 that.
 
 Every tool acts on your **personal workspace**. A request signed in over OAuth
-is pinned to it and cannot be pointed at a shared workspace, so the agent never
-sees a household's books, only your own.
+is pinned to it and cannot be pointed at a shared workspace, so the agent sees
+only your own transactions, never one you share with someone else.
 
 > **Headless caveat:** in `claude -p` / Agent SDK runs there is no `/mcp` panel
 > to complete OAuth, so the Taz tools report as unavailable until you have
@@ -38,8 +38,9 @@ everything the API can do.
   a full export of categories, rules and transactions, categories, rules, the
   transactions a rule matches, and the uncategorized report.
 - `testRule`, which previews what a rule would match without saving it.
-- Writes: categories (create, rename, delete, restore a deleted one; deleting one that rules use moves them to another category),
-  rules (create, edit, delete, bulk delete, restore deleted ones,
+- Writes: categories (create, rename, delete, restore a deleted one; deleting
+  one that rules use moves them to another category), rules (create, edit,
+  delete, bulk delete, restore deleted ones,
   reapply all), `suggestRules` (creates rules for merchants no rule covers yet),
   a per-transaction category override, delete and undelete (single and batch),
   a duplicate scan and dismissing a duplicate cluster, and importing an export
