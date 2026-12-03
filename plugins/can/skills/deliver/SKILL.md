@@ -48,9 +48,10 @@ defaults to `To Do` and is matched case-insensitively by name.
      not, and list it in the summary.
    - `closed` (unmerged): an abandoned attempt. Implement it fresh, and give
      the agent the closed PR's URL so it can see what was tried.
-3. **Read every ticket's comments** (`list_comments`). Unblock notes ("0.1.5 is
-   published now"), corrections and prior attempts live there, not in the
-   description.
+3. **Read the comments of every ticket that has any** (`list_comments`, only
+   where the list reply's `commentCount` is above 0; skip the call otherwise).
+   Unblock notes ("0.1.5 is published now"), corrections and prior attempts
+   live there, not in the description.
 4. **Verify external prerequisites the tickets assert.** A ticket that says a
    package version "is published" or another repo's PR "has merged" is a claim
    — check the registry (`pnpm view <pkg> versions`), the sibling repo on

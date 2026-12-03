@@ -9,7 +9,7 @@
     {
       "name": "can",
       "source": "./plugins/can",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "description": "Slash commands for the Can kanban workflow, plus the hosted Can MCP server.",
       "keywords": [
         "kanban",
