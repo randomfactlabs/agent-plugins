@@ -17,6 +17,19 @@
         "randomfact",
         "mcp"
       ]
+    },
+    {
+      "name": "inv",
+      "source": "./plugins/inv",
+      "version": "0.1.0",
+      "description": "The hosted Investment Analyzer MCP server, with the plan-review and checkup workflows.",
+      "keywords": [
+        "investments",
+        "retirement",
+        "inv",
+        "randomfact",
+        "mcp"
+      ]
     }
   ]
 }
