@@ -30,6 +30,19 @@
         "randomfact",
         "mcp"
       ]
+    },
+    {
+      "name": "taz",
+      "source": "./plugins/taz",
+      "version": "0.1.0",
+      "description": "The hosted Transaction Analyzer MCP server: your transactions, categories and categorization rules.",
+      "keywords": [
+        "transactions",
+        "budgeting",
+        "taz",
+        "randomfact",
+        "mcp"
+      ]
     }
   ]
 }

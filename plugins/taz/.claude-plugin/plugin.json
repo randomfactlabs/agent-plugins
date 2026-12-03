@@ -1,0 +1,8 @@
+{
+  "name": "taz",
+  "description": "The hosted Transaction Analyzer MCP server: read, summarize and categorize your transactions, and manage the categories and rules that categorize them.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Don"
+  }
+}
