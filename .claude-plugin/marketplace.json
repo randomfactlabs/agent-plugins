@@ -1,10 +1,10 @@
 {
   "name": "randomfactlabs",
   "owner": {
-    "name": "RandomFact Labs"
+    "name": "Random Fact Labs"
   },
   "version": "1.0.0",
-  "description": "Claude Code plugins for the RandomFact product suite.",
+  "description": "Claude Code plugins for the Random Fact product suite.",
   "plugins": [
     {
       "name": "can",
