@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "inv": {
+      "type": "http",
+      "url": "https://mcp.inv.randomfact.com"
+    }
+  }
+}

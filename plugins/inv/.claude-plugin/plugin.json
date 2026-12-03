@@ -1,0 +1,8 @@
+{
+  "name": "inv",
+  "description": "The hosted Investment Analyzer MCP server: portfolio, trades, balances and the retirement plan as tools, plus the plan-review and checkup prompts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Don"
+  }
+}
