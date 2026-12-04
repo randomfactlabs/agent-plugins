@@ -82,5 +82,9 @@ claude --plugin-dir ./plugins/taz
 ```
 
 The Transaction Analyzer docs register the same server by hand as
-`transaction-analyzer` with `claude mcp add`. Use the plugin or that
-registration, not both: two registrations give you two copies of every tool.
+`transaction-analyzer` with `claude mcp add`. Use one route: Claude Code
+connects to a URL only once, and when a `claude mcp add` registration has the
+same URL it keeps that one and skips the plugin's server, so the plugin adds
+nothing. To switch to the plugin, run `claude mcp remove transaction-analyzer`
+first. The full setup, including ChatGPT and Gemini, is at
+<https://taz.randomfact.com/docs/connect-your-ai-assistant>.

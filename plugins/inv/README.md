@@ -51,10 +51,13 @@ runs the same prompts. Only the **first word** after the command reaches the
 prompt as `focus`, so use one word: `/plugin:inv:inv:plan-review healthcare`.
 
 The prompt names carry Claude Code's prefix for a plugin's server,
-`plugin:<plugin>:<server>`. The Investment Analyzer docs show `/inv:plan-review`
-and `/inv:checkup`; those names apply when you register the server yourself as
-`inv` with `claude mcp add`. Use the plugin or that registration, not both:
-two registrations give you two copies of every tool.
+`plugin:<plugin>:<server>`. If you register the server yourself as `inv` with
+`claude mcp add`, the names read `/inv:plan-review` and `/inv:checkup` instead.
+Use one route: Claude Code connects to a URL only once, and when a
+`claude mcp add` registration has the same URL it keeps that one and skips the
+plugin's server, so the plugin adds nothing. To switch to the plugin, run
+`claude mcp remove inv` first. The full setup, including ChatGPT and Gemini, is
+at <https://inv.randomfact.com/docs/connect-your-ai-assistant>.
 
 ## Install
 
