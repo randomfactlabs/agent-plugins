@@ -1,0 +1,32 @@
+{
+  "name": "can",
+  "version": "0.1.9",
+  "description": "Slash commands for the Can kanban workflow (/can:pr, /can:deliver), bundling the hosted Can MCP server.",
+  "author": {
+    "name": "Random Fact Labs",
+    "url": "https://randomfact.com"
+  },
+  "homepage": "https://can.randomfact.com",
+  "repository": "https://github.com/randomfactlabs/agent-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Can",
+    "shortDescription": "Kanban boards and tickets",
+    "longDescription": "Reads and updates your Can boards, columns and tickets, with the ticket-to-PR and column-delivery workflows. Sign in with the Google account you use for the app.",
+    "developerName": "Random Fact Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://can.randomfact.com",
+    "defaultPrompt": [
+      "What is in To Do on my board?",
+      "Summarize the tickets in progress."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
