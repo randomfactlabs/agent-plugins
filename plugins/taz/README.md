@@ -81,6 +81,12 @@ Or, for local development:
 claude --plugin-dir ./plugins/taz
 ```
 
+In the **ChatGPT desktop app**, open **Settings**, then **Plugins**, click
+**Add** and choose **Add a marketplace**, enter
+`https://github.com/randomfactlabs/agent-plugins`, and install **Transaction Analyzer**.
+ChatGPT reads [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) for that
+name and the icon.
+
 The Transaction Analyzer docs register the same server by hand as
 `transaction-analyzer` with `claude mcp add`. Use one route: Claude Code
 connects to a URL only once, and when a `claude mcp add` registration has the

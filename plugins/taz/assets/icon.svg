@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">
+  <style>
+    .r2 { stroke: #071f39; }
+    .r3 { stroke: #915e00; }
+    .hub { fill: #915e00; }
+    @media (prefers-color-scheme: dark) {
+      .r2 { stroke: #c0e5f9; }
+      .r3 { stroke: #fce9a8; }
+      .hub { fill: #fce9a8; }
+    }
+  </style>
+  <g transform="rotate(-90 50 50)" fill="none" stroke-width="13">
+    <circle cx="50" cy="50" r="30" stroke="#3f7ca5" stroke-dasharray="48 140.5" />
+    <circle class="r2" cx="50" cy="50" r="30" stroke-dasharray="38 150.5" stroke-dashoffset="-52" />
+    <circle class="r3" cx="50" cy="50" r="30" stroke-dasharray="28 160.5" stroke-dashoffset="-94" />
+    <circle cx="50" cy="50" r="30" stroke="#f7b600" stroke-dasharray="52 136.5" stroke-dashoffset="-126" />
+  </g>
+  <circle class="hub" cx="50" cy="50" r="8.5" />
+</svg>

@@ -9,7 +9,7 @@
     {
       "name": "can",
       "source": "./plugins/can",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "Slash commands for the Can kanban workflow, plus the hosted Can MCP server.",
       "keywords": [
         "kanban",
@@ -21,7 +21,7 @@
     {
       "name": "inv",
       "source": "./plugins/inv",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "The hosted Investment Analyzer MCP server, with the plan-review and checkup workflows.",
       "keywords": [
         "investments",
@@ -34,7 +34,7 @@
     {
       "name": "taz",
       "source": "./plugins/taz",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "The hosted Transaction Analyzer MCP server: your transactions, categories and categorization rules.",
       "keywords": [
         "transactions",

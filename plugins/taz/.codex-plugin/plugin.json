@@ -1,0 +1,32 @@
+{
+  "name": "taz",
+  "version": "0.1.1",
+  "description": "The hosted Transaction Analyzer MCP server: read, summarize and categorize your transactions, and manage the categories and rules that categorize them.",
+  "author": {
+    "name": "Random Fact Labs",
+    "url": "https://randomfact.com"
+  },
+  "homepage": "https://taz.randomfact.com",
+  "repository": "https://github.com/randomfactlabs/agent-plugins",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Transaction Analyzer",
+    "shortDescription": "Categorize your transactions",
+    "longDescription": "Reads, summarizes and categorizes your transactions in Transaction Analyzer, and manages the categories and rules that categorize them. Sign in with the Google account you use for the app.",
+    "developerName": "Random Fact Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://taz.randomfact.com",
+    "defaultPrompt": [
+      "What did I spend by category last month?",
+      "Which transactions are still uncategorized?",
+      "Suggest rules for my uncategorized transactions."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

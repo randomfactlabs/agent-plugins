@@ -1,7 +1,7 @@
 {
   "name": "inv",
   "description": "The hosted Investment Analyzer MCP server: read and update your household's accounts, trades, balances and retirement plan, with the plan-review and checkup workflows.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Don"
   }
