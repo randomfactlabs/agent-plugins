@@ -1,0 +1,33 @@
+{
+  "name": "onevolume",
+  "version": "0.1.0",
+  "description": "The hosted One Volume MCP server: read and update your catalog of physical pieces and attach photos from your computer, with the /onevolume:load skill for loading a folder of photos or a spreadsheet.",
+  "author": {
+    "name": "Random Fact Labs",
+    "url": "https://randomfact.com"
+  },
+  "homepage": "https://onevolume.org",
+  "repository": "https://github.com/randomfactlabs/agent-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "One Volume",
+    "shortDescription": "Your catalog of physical pieces",
+    "longDescription": "Reads and updates your One Volume catalog: its profile, craft fields and pieces. Attaches photos from your computer, and loads a folder of photos or a spreadsheet after showing you a dry run to confirm. Every tool acts on your own catalog only. Sign in with your One Volume account.",
+    "developerName": "Random Fact Labs",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://onevolume.org",
+    "defaultPrompt": [
+      "Which of my pieces are still drafts?",
+      "How many more pieces can my plan publish?",
+      "Add a Wood species craft field to my catalog."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}
