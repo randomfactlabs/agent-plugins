@@ -1,6 +1,6 @@
 {
   "name": "can",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Slash commands for the Can kanban workflow (/can:pr, /can:deliver), bundling the hosted Can MCP server.",
   "author": {
     "name": "Random Fact Labs",
