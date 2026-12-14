@@ -143,7 +143,14 @@ ticket comment and the summary. Don't touch the subagents' files.
 
 ## 5. As each PR lands — review, then merge
 
-Never merge on the agent's report alone. For each PR, in order:
+Never merge on the agent's report alone.
+
+**Link each PR as it is reported:** `create_link` it on its ticket (`{ slug,
+key, ticketKey, body: { url } }`). The agent was told not to touch the board,
+and a PR links itself only in a GitHub-connected workspace; the call is
+idempotent, so it is harmless where it already has.
+
+Then, for each PR, in order:
 
 1. **Read the diff yourself** (`gh pr diff`). Look specifically for:
    - **User-visible copy or composition changes the ticket did not ask for.**
@@ -173,8 +180,10 @@ Never merge on the agent's report alone. For each PR, in order:
    you changed and why.
 4. **Squash-merge** with the subject `<KEY>: <title> (#<PR>)`, then
    `git pull --ff-only` on the main checkout.
-5. **Comment on the ticket**: PR URL + merge sha, what changed, what was
-   verified, what was deliberately not done, the follow-up tickets filed.
+5. **Comment on the ticket**: PR URL + merge sha, what changed, the key
+   decisions, what was verified, what your review changed, what was
+   deliberately not done, the follow-up tickets filed. The ticket is the
+   record people read: repeat what the PR body says rather than point at it.
 6. **See the ticket to `done`** — merged is accepted. In a GitHub-connected
    workspace the merge moves it: the PR linked itself from the key in its
    title, and the done-on-merge rule moves the ticket once every linked PR is
