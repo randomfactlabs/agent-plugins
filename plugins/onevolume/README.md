@@ -54,7 +54,7 @@ agent's access anytime under Connected apps in
 The skill is thin on purpose: it signs the agent in, reads the catalog, and
 then follows `get_help` topic `bulk-load`, so the procedure stays the one the
 server serves. The server also offers the same procedure as an MCP prompt,
-which Claude Code lists as `/plugin:onevolume:onevolume:load`.
+which Claude Code lists as `/plugin:onevolume:onevolume:bulk-load`.
 
 Piece pages carry no prices, sold badges, buy buttons, or sales links, and no
 buyer details. The server's instructions and the skill tell the agent to leave
@@ -90,7 +90,7 @@ The One Volume docs register the same server by hand as `onevolume` with
 `claude mcp add`. Use one route: Claude Code connects to a URL only once, and
 when a `claude mcp add` registration has the same URL it keeps that one and
 skips the plugin's server, so the plugin's server adds nothing. That
-registration also lists the server's prompt as `/onevolume:load`, beside this
-plugin's skill of the same name. To switch to the plugin, run
+registration also lists the server's prompt as `/onevolume:bulk-load`, beside
+this plugin's `/onevolume:load` skill. To switch to the plugin, run
 `claude mcp remove onevolume` first. The full setup is at
 <https://onevolume.org/docs>.
