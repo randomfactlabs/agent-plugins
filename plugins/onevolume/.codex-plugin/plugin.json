@@ -1,12 +1,12 @@
 {
   "name": "onevolume",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The hosted One Volume MCP server: read and update your catalog of physical pieces and attach photos from your computer, with the /onevolume:load skill for loading a folder of photos or a spreadsheet.",
   "author": {
     "name": "Random Fact Labs",
     "url": "https://randomfact.com"
   },
-  "homepage": "https://onevolume.org",
+  "homepage": "https://onevolume.art",
   "repository": "https://github.com/randomfactlabs/agent-plugins",
   "license": "MIT",
   "skills": "./skills/",
@@ -21,7 +21,7 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://onevolume.org",
+    "websiteURL": "https://onevolume.art",
     "defaultPrompt": [
       "Which of my pieces are still drafts?",
       "How many more pieces can my plan publish?",

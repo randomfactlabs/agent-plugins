@@ -2,7 +2,7 @@
   "mcpServers": {
     "onevolume": {
       "type": "http",
-      "url": "https://mcp.onevolume.org"
+      "url": "https://mcp.onevolume.art"
     }
   }
 }

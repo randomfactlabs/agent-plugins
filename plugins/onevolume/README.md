@@ -1,6 +1,6 @@
 # onevolume
 
-The hosted [One Volume](https://onevolume.org) MCP server and the
+The hosted [One Volume](https://onevolume.art) MCP server and the
 `/onevolume:load` skill, packaged as a plugin so they install from this
 marketplace instead of a `claude mcp add` line.
 
@@ -13,7 +13,7 @@ locally.
 ## Bundled MCP server
 
 [`.mcp.json`](.mcp.json) registers the hosted server (`onevolume`) over HTTP at
-`https://mcp.onevolume.org`. It carries **no credentials**. The server uses
+`https://mcp.onevolume.art`. It carries **no credentials**. The server uses
 OAuth and registers your client itself. After installing the plugin, run
 `/mcp`, pick `plugin:onevolume:onevolume`, and sign in with your One Volume
 account (Google or an email link) on the page that opens in your browser.
@@ -21,7 +21,7 @@ Tokens refresh automatically after that.
 
 Every tool acts as the maker who signed in, on their catalog only. Remove the
 agent's access anytime under Connected apps in
-[Catalog settings](https://onevolume.org/catalog/settings).
+[Catalog settings](https://onevolume.art/catalog/settings).
 
 > **Headless caveat:** in `claude -p` / Agent SDK runs there is no `/mcp` panel
 > to complete OAuth, so the One Volume tools report as unavailable until you
@@ -93,4 +93,4 @@ skips the plugin's server, so the plugin's server adds nothing. That
 registration also lists the server's prompt as `/onevolume:bulk-load`, beside
 this plugin's `/onevolume:load` skill. To switch to the plugin, run
 `claude mcp remove onevolume` first. The full setup is at
-<https://onevolume.org/docs>.
+<https://onevolume.art/docs>.
