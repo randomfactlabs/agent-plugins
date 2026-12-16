@@ -1,9 +1,9 @@
 {
   "name": "onevolume",
   "description": "The hosted One Volume MCP server: read and update your catalog of physical pieces and attach photos from your computer, with the /onevolume:load skill for loading a folder of photos or a spreadsheet.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Don"
   },
-  "privacyPolicyUrl": "https://onevolume.org/privacy"
+  "privacyPolicyUrl": "https://onevolume.art/privacy"
 }

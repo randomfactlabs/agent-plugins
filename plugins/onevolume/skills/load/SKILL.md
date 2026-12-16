@@ -21,7 +21,7 @@ with the tools. Do not reproduce it from memory: fetch it and follow it.
    catalog data.
 2. **Read the catalog.** Call `get_catalog` first. If it returns 404, the maker
    has no catalog yet: ask them to set one up at
-   <https://onevolume.org/catalog>, then stop.
+   <https://onevolume.art/catalog>, then stop.
 3. **Load the procedure.** Call `get_help` with `topic: "bulk-load"` and follow
    it step by step: inspect the files read-only, show the maker a dry run, and
    write only after they confirm it. If `get_help` fails, tell the maker and
