@@ -39,10 +39,11 @@ with the tools. Do not reproduce it from memory: fetch it and follow it.
   folder names say.
 - **Ask before deleting.** `delete_piece` cannot be undone, and `update_piece`
   with `photos` replaces the whole photo list.
-- **Drafts past the limit.** If the batch would publish more pieces than
-  `get_catalog` reports room for (`billing.publishedLimit` minus
-  `billing.publishedPieceCount`), create the extra pieces as `draft`. Never
-  assume a limit `get_catalog` did not report.
+- **The piece limit counts drafts.** The room left is `billing.pieceLimit`
+  minus `billing.pieceCount` from `get_catalog`, and drafts count too. If the
+  batch holds more pieces than that, say so: only that many can be created
+  until the maker deletes pieces they no longer need or adds room in Plan &
+  billing. Never assume a limit `get_catalog` did not report.
 
 ## Photos
 
