@@ -47,7 +47,7 @@
     {
       "name": "onevolume",
       "source": "./plugins/onevolume",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "The hosted One Volume MCP server, with the /onevolume:load skill for loading a folder of photos or a spreadsheet.",
       "keywords": [
         "catalog",
